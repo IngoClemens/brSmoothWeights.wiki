@@ -8,7 +8,7 @@ To install run the installer for your platform and follow the instructions.
 Depending on the type of chosen installation all files will be created and placed automatically.
 Also a log file will be created documenting the installation.
 
-After the installation restart Maya. The **skin menu** in the rigging menu bar should now contain the menu items **Paint Smooth Weights Tool** and **Paint Transfer Weights Tool**.
+After the installation restart Maya. The **Skin menu** in the rigging menu bar should now contain the menu items **Paint Smooth Weights Tool** and **Paint Transfer Weights Tool**.
 
 ## Uninstall ##
 To uninstall run the installer script again and choose _Uninstall_.
