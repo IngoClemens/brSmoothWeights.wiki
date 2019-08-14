@@ -22,7 +22,7 @@ Ctrl-drag to deselect vertices from the current selection.
 ### Clear the vertex selection ###
 Shift+Ctrl+LMB to clear the current vertex selection.
 
-See [Settings](https://github.com/IngoClemens/brSmoothWeights/wiki/Settings) for the list of tool settings.
+See [Tool Settings](https://github.com/IngoClemens/brSmoothWeights/wiki/Tool-Settings) for the list of tool settings.
 
 ## Note ##
 The brush circle only displays when the mouse button is pressed. This is due to a missing Qt implementation and still needs to be addressed.
