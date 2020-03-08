@@ -1,3 +1,9 @@
+**1.2.0 (2020-03-07)**
+* Added support for Maya 2020.
+* Removed support for the legacy viewport. The brush circle doesn't display.
+* Fixed that locked influences are not fully respected in all cases.
+* Fixed that the adjustment speed for brush values depends on the near clipping plane of the camera.
+
 **1.1.3 (2019-01-18)**
 * When re-selecting the tools the last influence selection as well as search string, if any, gets remembered.
 * Fixed a smaller issue where the influence list gets rebuilt every time the tool gets selected even though the selected mesh didn't change. This caused a lag when activating the tool with larger hierarchies.
