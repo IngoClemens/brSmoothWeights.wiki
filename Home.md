@@ -10,7 +10,7 @@ By default brSmoothWeights smoothes across shell boundaries to maintain the inte
 In addition the new volume-based smoothing allows to smooth across several discontinuous shells whereas the default smoothing is surface based. Volume smoothing should be handled with care as it can easily introduce weights in areas which shouldn't be affected.
 The brush display is customizable as well as the help information.
 
-Feature overview on Vimeo: [brSmoothWeights](https://vimeo.com/304704799)
+Feature overview on YouTube: [brSmoothWeights](https://youtu.be/cT5zW-byR_c)
 
 ### brTransferWeights ###
 brTransferWeights is a complementary tool for skin weight editing which allows to easily transfer skin cluster weights from one influence to another either by painting or by setting absolute weights. The direction of the transfer can also be quickly reversed. By default the weights from the source influence are added to the destination influence but can also completely replace the previous values.
